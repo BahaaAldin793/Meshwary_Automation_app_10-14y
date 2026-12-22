@@ -1,0 +1,24 @@
+{
+  "name": "automation-app",
+  "version": "2.0.0",
+  "description": "Mashwary registration automation (10-14 years)",
+  "main": "server.js",
+  "bin": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "pkg . --targets node22-win-x64 --output dist/Automation.exe"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "puppeteer-core": "24.42.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "6.26.3"
+  },
+  "pkg": {
+    "targets": ["node22-win-x64"],
+    "outputPath": "dist"
+  },
+  "license": "ISC"
+}
